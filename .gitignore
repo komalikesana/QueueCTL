@@ -1,0 +1,47 @@
+# Ignore virtual environments
+
+.venv/
+
+venv/
+
+
+
+# Ignore Python cache files
+
+_pycache_/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+
+
+# Ignore SQLite database
+
+queue.db
+
+
+
+# Ignore logs and temp files
+
+*.log
+
+*.tmp
+
+*.bak
+
+
+
+# Ignore VS Code settings
+
+.vscode/
+
+
+
+# Ignore system files
+
+.DS_Store
+
+Thumbs.db
